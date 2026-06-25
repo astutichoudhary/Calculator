@@ -1,5 +1,5 @@
 print("----Welcome to Calculator----")
-print("Enter esc to exit calc")
+
 a = float(input("Enter first number: "))
 op = input("Enter operation(+,-,*,/) ")
 b = float(input("Enter second number: "))
@@ -18,4 +18,5 @@ def calc():
             return("Invalid. Division by Zero is undefined.")
     else:
          print("Invalid operation.")
+
 print(calc())
